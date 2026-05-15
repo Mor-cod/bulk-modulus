@@ -1,0 +1,60 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Local environment files
+.env
+.env.*
+
+# Model binaries and generated cache
+*.pkl
+*.joblib
+.matplotlib/
+dataset_inspection.json
+
+# Keep only selected publication figures in Git
+figures/*
+!figures/correlation_heatmap.png
+!figures/model_comparison_all_metrics.png
+!figures/nature_style_ml_workflow.pdf
+!figures/nature_style_ml_workflow.png
+!figures/nature_style_ml_workflow.svg
+!figures/svr_rbf_predicted_vs_actual.png
+!figures/svr_rbf_residuals.png
+!figures/xgboost_feature_importance.png
+
+# Large temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local manuscript/source notes not required for the code release
+*.docx

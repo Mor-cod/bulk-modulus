@@ -1,0 +1,11 @@
+model,test_R2,test_RMSE,test_MAE,cv_R2_mean,cv_R2_std,best_params
+GBDT,0.9167412231053198,9.323088998539788,6.130055322300945,0.8429916787698073,0.038331807131856264,"{""model__subsample"": 0.8, ""model__n_estimators"": 200, ""model__min_samples_leaf"": 5, ""model__max_depth"": 4, ""model__learning_rate"": 0.05}"
+SVR RBF,0.9164075292225096,9.341753377858348,6.01151132932551,0.8578228175089816,0.03739980506456159,"{""model__gamma"": ""auto"", ""model__epsilon"": 1.0, ""model__C"": 100}"
+LightGBM,0.9068496515689769,9.86136556489803,6.571380064067473,0.8422293027313177,0.03513482203701878,"{""model__subsample"": 0.8, ""model__num_leaves"": 15, ""model__n_estimators"": 100, ""model__max_depth"": 5, ""model__learning_rate"": 0.1, ""model__colsample_bytree"": 0.8}"
+XGBoost,0.9047702299215955,9.970827081683048,6.723930345882068,0.8377149394495909,0.033955771136896976,"{""model__subsample"": 0.8, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 200, ""model__max_depth"": 3, ""model__learning_rate"": 0.1, ""model__colsample_bytree"": 1.0}"
+Neural Network,0.88907560503386,10.76114172166994,7.616616891277391,0.836570286913053,0.03208000983861582,"{""model__learning_rate_init"": 0.005, ""model__hidden_layer_sizes"": [128], ""model__alpha"": 0.0001, ""model__activation"": ""relu""}"
+Random Forest,0.8890696181043164,10.76143212365058,7.837335840831455,0.8075235883103213,0.04220054656841938,"{""model__n_estimators"": 800, ""model__min_samples_split"": 2, ""model__min_samples_leaf"": 1, ""model__max_features"": ""sqrt"", ""model__max_depth"": 10}"
+SVR Polynomial,0.8724772079799665,11.538217546532259,7.531217687107098,0.8487723754691094,0.03644433037379682,"{""model__gamma"": ""scale"", ""model__epsilon"": 0.01, ""model__degree"": 2, ""model__C"": 100}"
+SVR Linear,0.8159966625322339,13.85982245215696,9.30058974367322,0.7077625577515183,0.04384190041931373,"{""model__epsilon"": 0.01, ""model__C"": 100}"
+Ridge,0.8156417139932142,13.873184040056886,9.791568755154522,0.731958981635002,0.04145022278252039,"{""model__alpha"": 0.01}"
+Lasso,0.8156049328261186,13.874567884696948,9.791516919056138,0.7319628990398876,0.04144420222437711,"{""model__alpha"": 0.0001}"
